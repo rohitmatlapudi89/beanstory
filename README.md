@@ -33,9 +33,8 @@ Beanstory is an interactive 3D explainer for home pour-over brewers. Enter what'
 ### Around the 3D view
 
 - **Bag controls:** origin (27 countries), altitude, 14 processing methods (washed, honeys, natural, anaerobic, carbonic maceration, cultured, co-fermented, thermal shock, wet-hulled, Monsooned Malabar, barrel-aged…), roast by name or Agtron number, days since roast, and 31 varietals across Indian, classic and African/exotic groups.
-- **Read my bag:** add a photo of the bag (upload, drag in, or paste) and, optionally, a few typed notes, and Claude fills in origin, altitude, process, roast, varietals and roast date. It shows what it found and what it couldn't, with an Undo. Where a Claude view cannot send photos, the photo box gives way to typing the details. The card can be collapsed before or after use. This is optional; every setting can still be set by hand.
-- **Bean notes:** the current layer explained, then a plain-language summary of the bag. For altitude, process, roast, varietal and freshness it gives *what it is* and *what it means* (brittleness, fines, solubility), followed by a three-step pouring guide. On claude.ai the summary is written live by Claude, and an **Ask Claude** box answers follow-up questions. Elsewhere, a built-in summary is used.
-- **V60 recipe:** temperature, ratio, bloom size and length, number of pours, agitation, pour timeline and total time, all derived from the bag. Grind settings are converted for 9 grinders (Timemore, Comandante, 1Zpresso, Kingrinder, Baratza, Fellow) or given as a target particle size.
+- **Bean notes:** the current layer explained, then a plain-language summary of the bag. For altitude, process, roast, varietal and freshness it gives *what it is* and *what it means* (brittleness, fines, solubility), the likely flavours in the cup, and a three-step pouring guide. Everything is worked out in the page from your settings, so it updates instantly and needs no account or internet service.
+- **V60 recipe:** hidden until you open it (*V60 recipe ›*, or press `V`). Temperature, ratio, bloom size and length, number of pours, agitation, pour timeline and total time, all derived from the settings on the left, for a 15 g dose. The only control in the panel is the grinder: settings are converted for 9 grinders (Timemore, Comandante, 1Zpresso, Kingrinder, Baratza, Fellow) or given as a target particle size.
 - **What changed:** after every tweak a small toast shows which properties moved, for example *Density 23 → 63 · Temp 97–98° · Pours 5*.
 - **One-page PDF:** the *PDF ↓* button in the notes panel saves an A4 summary of the current setting: a snapshot of the 3D view, the bean profile, the cell composition, the bean notes and the full V60 recipe.
 - **Clickable labels** on every model, plus keyboard shortcuts: `1`–`4` layers, `X` cherry view, `H` notes, `V` recipe, `R` reset view.
@@ -58,11 +57,7 @@ Opening `index.html` directly from disk also works in most browsers. An internet
 
 To host it on **GitHub Pages**, go to *Settings → Pages* and deploy from this branch's root.
 
-### Claude features
-
-The live notes and **Ask Claude** box use the claude.ai artifact *sample* capability. They only run when the page is opened as a Claude artifact, on the viewer's own Claude account, after a one-time permission prompt. Calls use the lightest ("quick") tier, ask for short, structured answers, and are cached for 24 hours per bag. Everywhere else the page falls back to the built-in summary, and everything else works the same.
-
-Visitors who can't get the Claude-written notes (signed out, or viewing outside claude.ai) see a one-time *Sign in with Claude* prompt; after closing it, a small button under the title brings it back.
+Everything runs in the page itself: no sign-in, no AI service and no API key. Anyone with the link gets the full app.
 
 ## How the model works
 

@@ -62,34 +62,6 @@ button{cursor:pointer;-webkit-tap-highlight-color:transparent}
 .stat .v{display:block;font-family:var(--f-mono);font-size:16px;color:var(--cyan);line-height:1.25}
 
 .console{flex:1;min-height:0;display:flex;flex-direction:column}
-.bag-card{display:flex;flex-direction:column;gap:10px;padding:12px 12px 12px;border-radius:12px;border:1px solid rgba(127,227,255,.3);background:rgba(127,227,255,.05)}
-.bag-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.bag-head .label{color:var(--cyan)}
-.bag-head button{border:0;background:none;padding:0;font-family:var(--f-mono);font-size:11px;color:var(--mute)}
-.bag-head button:hover{color:#fff}
-.bag-card.collapsed .bag-body{display:none}
-.bag-body{display:flex;flex-direction:column;gap:9px}
-.bag-drop{display:flex;align-items:center;gap:10px;padding:10px;border:1px dashed var(--line2);border-radius:10px;cursor:pointer;font-size:13px;color:var(--soft)}
-.bag-drop.over,.bag-drop:hover{border-color:var(--cyan);color:#fff}
-.bag-drop[hidden]{display:none!important}
-.bag-drop img{width:44px;height:44px;object-fit:cover;border-radius:6px}
-.bag-drop input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
-.bag-drop .x{margin-left:auto;border:0;background:none;color:var(--mute);font-size:13px;padding:0 4px}
-.bag-body textarea{width:100%;min-height:58px;resize:vertical;background:rgba(255,255,255,.04);border:1px solid var(--line2);border-radius:10px;padding:8px 10px;font:inherit;font-size:13px;color:var(--ink)}
-.bag-body textarea::placeholder{color:var(--faint)}
-.bag-nophoto{margin:0;font-size:12px;color:var(--mute);line-height:1.45}
-.bag-nophoto[hidden]{display:none}
-.bag-status{font-size:12.5px;color:var(--soft);line-height:1.5;display:flex;flex-direction:column;gap:6px}
-.bag-status:empty{display:none}
-.bag-status.warn{color:var(--amber)}
-.bag-status p{margin:0}
-.bag-status ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:3px}
-.bag-found li{display:grid;grid-template-columns:70px 1fr;gap:6px}
-.bag-found span{font-family:var(--f-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--cyan);padding-top:2px}
-.bag-miss{color:var(--faint)}
-.bag-notes li{color:var(--mute);font-size:12px}
-.bag-notes li::before{content:"· "}
-.bag-status .btn{align-self:flex-start}
 .console-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:24px;min-height:0;flex:1}
 .field{display:flex;flex-direction:column;gap:10px}
 .field-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
@@ -161,19 +133,6 @@ select option,select optgroup{background:#121829;color:var(--ink)}
 .eyebrow{font-family:var(--f-mono);font-size:11px;color:var(--cyan);letter-spacing:.04em;display:flex;justify-content:space-between;gap:10px}
 .eyebrow button{border:0;background:none;padding:0;color:var(--mute);font:inherit}
 .eyebrow button:hover{color:#fff}
-.signin-pill{display:inline-flex;align-items:center;gap:7px;margin-top:10px;padding:6px 12px;border-radius:999px;font-size:12.5px;font-weight:600;color:var(--ink);border:1px solid rgba(127,227,255,.45);background:rgba(127,227,255,.08);text-shadow:none}
-.signin-pill:hover{background:rgba(127,227,255,.18)}
-.signin-pill[hidden],.modal[hidden]{display:none!important}
-.modal-card [hidden]{display:none!important}
-.modal{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:16px;background:rgba(5,8,15,.6);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
-.modal-card{width:min(420px,100%);padding:24px 24px 20px;display:flex;flex-direction:column;gap:14px}
-.modal-card h2{margin:0;font-size:21px;font-weight:700;letter-spacing:-.2px;text-wrap:balance}
-.modal-card p{margin:0;font-size:14px;color:var(--soft);line-height:1.55}
-.modal-card ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:13.5px;color:var(--soft)}
-.modal-card li::marker{color:var(--cyan)}
-.modal-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
-.modal-actions .btn{padding:9px 14px;font-size:13.5px;text-decoration:none}
-.modal-card small{font-size:12px;color:var(--faint);line-height:1.45}
 .rh-tools{display:flex;gap:14px;align-items:center}
 .show-group{position:absolute;z-index:5;top:22px;right:24px;display:flex;gap:6px}
 .show-btn{padding:8px 14px;border-radius:12px;font-size:13px;font-weight:600;color:var(--ink);border:1px solid var(--line)}
@@ -197,19 +156,10 @@ select option,select optgroup{background:#121829;color:var(--ink)}
 .ai-out li{font-size:13.5px;color:var(--soft);line-height:1.55}
 .ai-out li::marker{color:var(--cyan)}
 .ai-out b,.ai-out strong{color:#fff;font-weight:600}
-.ai-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--faint)}
-.ai-bar .src{font-family:var(--f-mono);letter-spacing:.04em}
-.ai-bar .src.live{color:var(--cyan)}
 .btn{border:1px solid var(--line2);background:rgba(255,255,255,.04);border-radius:9px;padding:6px 11px;font-size:12.5px;color:var(--ink)}
 .btn:hover{border-color:var(--cyan)}
 .btn.primary{background:var(--cyan);border-color:var(--cyan);color:#0b0f1a;font-weight:600}
 .btn[disabled]{opacity:.5;cursor:default}
-.stale{font-size:12px;color:var(--amber)}
-.ask{display:flex;gap:6px}
-.ask input{flex:1;min-width:0;background:rgba(255,255,255,.04);border:1px solid var(--line2);border-radius:9px;padding:7px 10px;font-size:13px}
-.qa{display:flex;flex-direction:column;gap:10px}
-.qa .q{font-size:13px;color:#fff;font-weight:600}
-.qa .a{font-size:13.5px;color:var(--soft);line-height:1.55}
 .compbar{display:flex;height:14px;border-radius:7px;overflow:hidden;gap:1px;background:var(--line)}
 .compbar span{display:block;height:100%;transition:width .5s}
 .complist{display:flex;flex-direction:column;gap:5px}
@@ -325,22 +275,11 @@ details.more p{margin:8px 0 0;font-size:13.5px;color:var(--soft);line-height:1.6
     <div class="brand">
       <h1><span>From cherry to cup</span><b>Beanstory</b></h1>
       <p>Set what's on your bag. Watch the cherry, the bean and its cells change, and get a V60 recipe to match.</p>
-      <button type="button" class="signin-pill" id="signin-pill" hidden>✦ Open in Claude</button>
     </div>
     <div class="chips" id="chips"></div>
 
     <section class="console glass" aria-label="Your bag of coffee">
       <div class="console-body scroll">
-        <section class="bag-card" id="bag-card" aria-label="Fill settings from your bag">
-          <div class="bag-head"><span class="label">✦ Read my bag</span><button type="button" id="bag-toggle" aria-expanded="true" aria-controls="bag-body"><span id="bag-toggle-txt">Hide</span></button></div>
-          <div class="bag-body" id="bag-body">
-            <label class="bag-drop" id="bag-drop"><input type="file" id="bag-file" accept="image/*"><img id="bag-thumb" alt="Bag photo" hidden><span id="bag-drop-txt">Add a photo of the bag</span><button type="button" class="x" id="bag-clear-img" hidden aria-label="Remove photo">✕</button></label>
-            <p class="bag-nophoto" id="bag-nophoto" hidden>Photo reading isn't available in this Claude view. Type what's on the bag below instead.</p>
-            <textarea id="bag-text" placeholder="Notes (optional): anything else from the bag, e.g. &quot;washed + honey, whiskey barrel aged, 1,200 m, roasted 20 Sep&quot;" aria-label="Notes from the bag (optional)"></textarea>
-            <button type="button" class="btn primary" id="bag-go">Fill settings with Claude</button>
-            <div class="bag-status" id="bag-status" aria-live="polite"></div>
-          </div>
-        </section>
         <div class="field">
           <div class="field-head"><label class="label" for="altitude">Altitude</label><span class="readout" id="alt-out"></span></div>
           <input type="range" id="altitude" min="600" max="2400" step="50" value="1000">
@@ -388,19 +327,13 @@ details.more p{margin:8px 0 0;font-size:13.5px;color:var(--soft);line-height:1.6
     <div class="recipe-body scroll">
       <section class="nsec" id="reading"></section>
       <section class="nsec" aria-live="polite">
-        <div class="ai-bar"><span class="label">About this bag</span><span id="ai-actions"></span></div>
+        <span class="label">About this bag</span>
         <div class="ai-out" id="ai-out"></div>
-        <div class="ai-bar"><span class="src" id="ai-src">Summary</span></div>
-      </section>
-      <section class="nsec" id="ask-sec" hidden>
-        <span class="label">Ask Claude about this bag</span>
-        <form class="ask" id="ask-form"><input id="ask-in" type="text" placeholder="e.g. Why does natural process make more fines?" aria-label="Your question"><button class="btn" type="submit">Ask</button></form>
-        <div class="qa" id="qa"></div>
       </section>
     </div>
   </aside>
 
-  <aside class="recipe glass" aria-label="V60 recipe">
+  <aside class="recipe glass" aria-label="V60 recipe" hidden>
     <div class="recipe-head">
       <div class="rh-row"><h2>V60 recipe</h2><button type="button" class="rh-hide" id="hide-recipe">Hide ✕</button></div>
       <div class="for" id="recipe-for"></div>
@@ -409,29 +342,6 @@ details.more p{margin:8px 0 0;font-size:13.5px;color:var(--soft);line-height:1.6
   </aside>
 </div>
 
-<div class="modal" id="signin-modal" hidden role="dialog" aria-modal="true" aria-labelledby="signin-title">
-  <div class="modal-card glass">
-    <span class="label" style="color:var(--cyan)">Better with Claude</span>
-    <h2 id="signin-title">Get notes written for your exact bag</h2>
-    <p id="signin-lead">Open Beanstory in Claude (a free account works) and it will:</p>
-    <ul id="signin-list">
-      <li>explain your bean's altitude, process, roast and varietal in plain words</li>
-      <li>tell you what that means for grinding and pouring</li>
-      <li>answer your follow-up questions about the bag</li>
-    </ul>
-    <div class="modal-actions">
-      <button type="button" class="btn primary" id="signin-act" hidden></button>
-      <a class="btn primary" id="signin-go" href="https://claude.ai/artifact/3969w5PfFhYuEE4vGUDut4" target="_blank" rel="noopener">Open in Claude</a>
-      <button type="button" class="btn" id="signin-retry" hidden>Try again</button>
-      <button type="button" class="btn" id="signin-later">Continue without</button>
-    </div>
-    <small id="signin-diag" style="display:block;margin-top:6px;opacity:.7"></small>
-    <details id="signin-details" style="margin-top:8px;font-size:12px;opacity:.85"><summary style="cursor:pointer">Technical details</summary>
-      <pre id="signin-info" style="white-space:pre-wrap;word-break:break-word;margin:6px 0;padding:8px;border-radius:8px;background:rgba(255,255,255,.05);font:11px/1.45 var(--f-mono)"></pre>
-      <button type="button" class="btn" id="signin-copy">Copy details</button></details>
-    <small id="signin-hint">Everything else works without signing in. Notes are written on your own Claude account.</small>
-  </div>
-</div>
 
 <script type="importmap">
 {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
@@ -550,7 +460,7 @@ const $ = (s, el=document) => el.querySelector(s);
 const clamp = (v,a=0,b=1) => Math.min(b, Math.max(a, v));
 const lerp = (a,b,t) => a + (b - a) * t;
 const pct = v => Math.round(v * 100);
-const state = {cherryView:'cut', layer:0, altitude:1000, process:'cultured', agtron:65, varietals:new Set(['SL9','Chandragiri']), dose:15, days:14, origin:'India', bagName:null, grinder:(() => { try { return localStorage.getItem('bs-grinder') || 'c2'; } catch (e) { return 'c2'; } })(), selected:null};
+const state = {cherryView:'cut', layer:0, altitude:1000, process:'cultured', agtron:65, varietals:new Set(['SL9','Chandragiri']), dose:15, days:14, origin:'India', grinder:(() => { try { return localStorage.getItem('bs-grinder') || 'c2'; } catch (e) { return 'c2'; } })(), selected:null};
 
 function piece(pts, x){ if (x <= pts[0][0]) return pts[0][1]; for (let i = 1; i < pts.length; i++) if (x <= pts[i][0]){ const [x0,y0] = pts[i-1], [x1,y1] = pts[i]; return lerp(y0, y1, (x - x0) / (x1 - x0)); } return pts[pts.length-1][1]; }
 
@@ -1015,127 +925,38 @@ function freshMeans(d){
   if (d <= 45) return 'Less gas, so water wets the bed fast; a short bloom is enough.';
   return 'Little gas and fading aromatics; grind slightly finer to keep strength.';
 }
+// Likely flavours: roast sets the base, processing adds its signature (tendencies, not promises)
+const PROC_FLAVOUR = {washed:'clean and crisp', semiwashed:'sweet and rounded', yhoney:'sweet, lightly fruity', rhoney:'stone fruit and honey', bhoney:'jammy, dried fruit',
+  natural:'berry and ripe fruit', anaerobic:'boozy, tropical, funky', carbonic:'winey, candy-like fruit', cultured:'creamy, tropical fruit', coferment:'loud added-fruit or spice notes',
+  thermal:'perfumed, floral fruit', wethulled:'earthy, herbal, cedar', monsooned:'woody, spicy, very low acid', barrel:'oak, vanilla and spirit'};
+function flavourNote(M){
+  const a = M.st.agtron;
+  const base = a >= 75 ? 'bright, tea-like, citrus or floral' : a >= 63 ? 'fruit with light caramel' : a >= 53 ? 'caramel, nuts and milk chocolate' : a >= 43 ? 'dark chocolate and toast' : 'roasty, bittersweet, smoky';
+  return `Likely ${base}. Process character: ${PROC_FLAVOUR[M.P.id] || 'clean'}.`;
+}
 function builtinData(M){
   const lvl = v => v > .66 ? 'high' : v > .4 ? 'medium' : 'low', r = M.recipe;
   return {
     traits:[['Altitude', altNote(M), altMeans(M)], ['Process', PROC_NOTE[M.P.id], PROC_MEANS[M.P.id]], ['Roast', roastNote(M.st.agtron), roastMeans(M.st.agtron)], ['Varietal', varNote(M), varMeans(M)], ['Freshness', freshNote(M.st.days), freshMeans(M.st.days)]],
-    cup:`${lvl(M.acidity)[0].toUpperCase() + lvl(M.acidity).slice(1)} acidity, ${lvl(M.sweetness)} sweetness, ${lvl(M.body)} body. ${M.solubility > .6 ? 'Easy to over-extract (bitter, dry).' : M.solubility < .4 ? 'Easy to under-extract (sour, thin).' : 'Balanced to extract.'}`,
+    cup:`${flavourNote(M)} ${lvl(M.acidity)[0].toUpperCase() + lvl(M.acidity).slice(1)} acidity, ${lvl(M.sweetness)} sweetness, ${lvl(M.body)} body. ${M.solubility > .6 ? 'Easy to over-extract (bitter, dry).' : M.solubility < .4 ? 'Easy to under-extract (sour, thin).' : 'Balanced to extract.'}`,
     pour:[
       r.agitate === 'high' ? 'Bloom and stir well: the dense bed needs help to wet through.' : M.co2 > .65 ? 'Give the bloom its full time: lots of gas to clear.' : 'Bloom, then let the bed settle before pouring on.',
       r.agitate === 'high' ? 'Spiral pours out to the edges to keep water moving through tight cells.' : r.agitate === 'low' ? 'Pour slowly in the centre; little agitation keeps fines from clogging the paper.' : 'Small circles near the centre, a soft swirl at the end.',
-      'Sour or thin next time: grind finer or go hotter. Bitter or dry: grind coarser or cooler.',
+      `Aim to finish around ${fmtT(r.drain)}. Much slower: grind coarser. Much faster: grind finer.`,
     ],
   };
 }
-// --- live Claude write-up -------------------------------------------------
 const esc = t => t.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
-function md(text){
-  let html = '', list = false;
-  const inline = t => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
-  for (const raw of text.split('\n')){
-    const line = raw.trim();
-    if (/^[-*•] /.test(line)){ if (!list){ html += '<ul>'; list = true; } html += `<li>${inline(line.slice(2))}</li>`; continue; }
-    if (list){ html += '</ul>'; list = false; }
-    if (!line) continue;
-    if (/^#{1,4} /.test(line)) html += `<h3>${inline(line.replace(/^#+ /, ''))}</h3>`;
-    else html += `<p>${inline(line)}</p>`;
-  }
-  return html + (list ? '</ul>' : '');
-}
-function bagFacts(M){
-  const st = M.st, r = M.recipe, p = v => Math.round(v*100);
-  return [
-    `Origin: ${st.origin} (about ${Math.abs(ORIGIN[st.origin].lat)}° from the equator)`,
-    `Altitude: ${st.altitude} m (model treats it like ~${Math.round(M.effAlt/50)*50} m equatorial-equivalent)`,
-    `Processing: ${M.P.name}`,
-    `Roast: Agtron ${st.agtron} on the SCA scale (95 very light … 25 very dark)`,
-    `Varietal(s): ${st.varietals.size ? [...st.varietals].join(', ') : 'unknown'}`,
-    `Roasted ${st.days} days ago`,
-    `Model estimates 0-100 (relative, not lab values): density ${p(M.density)}, porosity ${p(M.porosity)}, fines risk ${p(M.fines)}, solubility ${p(M.solubility)}, acidity ${p(M.acidity)}, sweetness ${p(M.sweetness)}, body ${p(M.body)}, CO2 ${p(M.co2)}`,
-    `Brewing approach the app suggests for this bean on a V60: ${r.tLo}-${r.tHi} °C, ratio 1:${r.ratio}, ${r.grindWord.split(' · ')[0]} grind, ${r.style.toLowerCase()} with ${r.agitate} agitation.`,
-  ].join('\n');
-}
 const NOTE_KEYS = ['Altitude', 'Process', 'Roast', 'Varietal', 'Freshness'];
-function summaryPrompt(M){
-  return `Explain one bag of coffee to a home V60 brewer who is not an expert.
-
-The bag:
-${bagFacts(M)}
-
-Reply with only JSON in exactly this shape:
-{"traits":{"Altitude":{"what":"…","means":"…"},"Process":{"what":"…","means":"…"},"Roast":{"what":"…","means":"…"},"Varietal":{"what":"…","means":"…"},"Freshness":{"what":"…","means":"…"}},"cup":"…","pour":["…","…","…"]}
-
-Rules:
-- Each trait has two parts:
-  "what": at most 20 words. What this characteristic is and what it did to the bean's structure or chemistry (e.g. altitude with this origin's latitude -> how tight or loose the cells are; what the processing put into or did to the bean).
-  "means": at most 28 words. The physical consequence and the brewing implication: brittleness, how many fines it makes when ground, how fast it dissolves, over- vs under-extraction risk, and what that means for grind, temperature or pouring (no numbers).
-- "cup": at most 25 words: likely flavour/texture and whether it tends to over- or under-extract.
-- "pour": exactly 3 steps, each at most 20 words, explaining HOW to pour this bean and why. Talk only about the bean and how to pour it. Never mention grinders, grinder settings, clicks or exact numbers (grams, °C); the recipe panel covers those. Step 3 is what to change if sour vs bitter.
-- Plain words. Say "tends to" where evidence is uncertain (varietal flavour, processing effects). Nothing about the specific farm or roaster.`;
-}
-const AI = {fn:null, data:null, key:'', busy:false, ctl:null, err:'', tier:''};
-const bagKey = () => JSON.stringify(['v2', state.origin, state.altitude, state.process, state.agtron, [...state.varietals], state.days]);
-const clip = (t, n) => { t = String(t ?? '').trim(); return t.length > n ? t.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : t; };
 function notesHTML(d){
   const rows = d.traits.map(([k, t, m]) => `<div class="nrow"><span class="k">${esc(k)}</span><span class="t">${esc(t)}${m ? `<span class="means">${esc(m)}</span>` : ''}</span></div>`).join('');
   return `${rows}<div class="nhead">In the cup</div><p>${esc(d.cup)}</p><div class="nhead">How to pour</div><ol class="nsteps">${d.pour.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`;
 }
+// Bean notes are built entirely in the page from the model: no network, no account needed.
 function renderNotes(){
-  $('#notes-for').textContent = `${state.bagName ? state.bagName + ' · ' : ''}${state.origin} · ${state.altitude} m · ${M.P.name} · Agtron ${state.agtron}`;
-  const live = AI.data && AI.key === bagKey();
-  const out = $('#ai-out'), src = $('#ai-src'), act = $('#ai-actions');
-  if (AI.busy){ src.textContent = 'Claude (quick tier) is writing…'; src.className = 'src live'; act.innerHTML = '<button type="button" class="btn" id="ai-stop">Stop</button>'; $('#ai-stop').onclick = () => AI.ctl?.abort(); return; }
-  if (live){ out.innerHTML = notesHTML(AI.data); src.textContent = `Written by Claude · ${AI.tier} tier · cached 24 h`; src.className = 'src live'; act.innerHTML = '<button type="button" class="btn" id="ai-go">Rewrite</button>'; }
-  else {
-    out.innerHTML = notesHTML(builtinData(M)) + (AI.err ? `<p class="stale">${AI.err}</p>` : '');
-    src.textContent = AI.data ? 'Built-in summary · bag changed' : 'Built-in summary'; src.className = 'src';
-    act.innerHTML = AI.fn ? `<button type="button" class="btn primary" id="ai-go">${AI.data ? 'Update with Claude' : 'Explain with Claude'}</button>` : '';
-  }
-  $('#ai-go')?.addEventListener('click', () => runAI(!!live));
+  $('#notes-for').textContent = `${state.origin} · ${state.altitude} m · ${M.P.name} · Agtron ${state.agtron}`;
+  $('#ai-out').innerHTML = notesHTML(builtinData(M));
 }
-async function runAI(fresh){
-  if (!AI.fn || AI.busy) return;
-  AI.busy = true; AI.err = ''; AI.ctl = new AbortController();
-  const key = bagKey();
-  renderNotes();
-  try {
-    const opts = {signal:AI.ctl.signal, modelTier:'quick', cache: fresh ? {gcTime:864e5, refresh:true} : {gcTime:864e5}};
-    let tier = 'quick';
-    const j = await AI.fn.json(summaryPrompt(M), {...opts, onText:() => {}});
-    const tr = j && j.traits || {};
-    const pour = Array.isArray(j?.pour) ? j.pour.slice(0, 3).map(x => clip(x, 160)) : [];
-    if (!NOTE_KEYS.every(k => tr[k] && (tr[k].what || typeof tr[k] === 'string')) || pour.length < 2 || !j.cup) throw {code:'invalid_json'};
-    AI.data = {traits:NOTE_KEYS.map(k => typeof tr[k] === 'string' ? [k, clip(tr[k], 190), ''] : [k, clip(tr[k].what, 170), clip(tr[k].means, 210)]), cup:clip(j.cup, 200), pour};
-    AI.key = key; AI.tier = tier;
-  } catch (e){
-    if (['not_granted','sampling_disabled','not_declared','capability_disabled','capability_removed'].includes(e.code)){ AI.fn = null; $('#ask-sec').hidden = true; CL.perm = e.code === 'not_granted' ? 'denied' : e.code; offerSignin(); bagAvailability(); }
-    else if (e.code === 'session_expired'){ AI.fn = null; $('#ask-sec').hidden = true; offerSignin(); }
-    else if (e.code === 'rate_limited') AI.err = 'Claude is busy or your usage limit was reached. Showing the built-in summary.';
-    else if (e.code !== 'cancelled') AI.err = 'Claude could not finish this time. Showing the built-in summary.';
-  } finally { AI.busy = false; renderNotes(); }
-}
-// Ask box
-const QA = [];
-function bindAsk(){
-  $('#ask-form').addEventListener('submit', async ev => {
-    ev.preventDefault();
-    const q = $('#ask-in').value.trim(); if (!q || !AI.fn) return;
-    $('#ask-in').value = '';
-    const item = document.createElement('div'); item.innerHTML = `<div class="q"></div><div class="a ai-out">Thinking…</div>`;
-    item.querySelector('.q').textContent = q; $('#qa').prepend(item);
-    const a = item.querySelector('.a');
-    QA.push({role:'user', content:q});
-    const rules = `You answer questions from a home V60 brewer (not an expert) about one bag of coffee and the science behind it. Do not mention specific grinders or grinder settings unless the user asks about grinders. Be accurate and brief (under 80 words, at most 4 short sentences or bullets), plain English, use "tends to" where evidence is uncertain. Context:\n${bagFacts(M)}`;
-    try {
-      const {text} = await AI.fn([{role:'user', content:rules}, ...QA.slice(-6)], {cache:false, modelTier:'quick', onText:({text}) => { a.innerHTML = md(text); }});
-      QA.push({role:'assistant', content:text});
-    } catch (e){
-      QA.pop();
-      a.textContent = e.code === 'rate_limited' ? 'Claude is busy or your usage limit was reached. Try again later.' : e.code === 'not_granted' ? 'Claude is not allowed for this page.' : (e.text || 'Claude could not answer this time.');
-    }
-  });
-}
-bindAsk();
 /* =====================================================================
    ONE-PAGE PDF SUMMARY
    ===================================================================== */
@@ -1152,7 +973,7 @@ function snapshot(){
 async function buildPDF(){
   const jsPDF = await loadJsPDF();
   const doc = new jsPDF({unit:'mm', format:'a4'});
-  const W = 210, H = 297, m = 12, r = M.recipe, notes = (AI.data && AI.key === bagKey()) ? AI.data : builtinData(M);
+  const W = 210, H = 297, m = 12, r = M.recipe, notes = builtinData(M);
   const navy = [11,15,26], cyan = [40,150,190], amber = [200,120,20], ink = [25,30,40], soft = [85,92,110], faint = [140,146,160];
   const font = (sz, style='normal', col=ink) => { doc.setFont('helvetica', style); doc.setFontSize(sz); doc.setTextColor(...col); };
   const text = (t, x, y, w, lh) => { const lines = doc.splitTextToSize(pdfText(t), w); doc.text(lines, x, y); return y + lines.length*lh; };
@@ -1161,7 +982,7 @@ async function buildPDF(){
   font(8, 'bold', [200,210,230]); doc.text('FROM CHERRY TO CUP', m, 11);
   font(20, 'bold', [127,227,255]); doc.text('BEANSTORY', m, 20);
   font(9, 'normal', [220,226,240]);
-  doc.text(pdfText(`${state.bagName ? state.bagName + ' · ' : ''}${state.origin} · ${state.altitude} m · ${M.P.name} · Agtron ${state.agtron} · ${[...state.varietals].join(' + ') || 'varietal unknown'} · roasted ${state.days} days ago`), m, 26.5, {maxWidth:W - 2*m - 30});
+  doc.text(pdfText(`${state.origin} · ${state.altitude} m · ${M.P.name} · Agtron ${state.agtron} · ${[...state.varietals].join(' + ') || 'varietal unknown'} · roasted ${state.days} days ago`), m, 26.5, {maxWidth:W - 2*m - 30});
   font(7.5, 'normal', [160,170,190]); doc.text(new Date().toLocaleDateString('en-GB', {day:'numeric', month:'short', year:'numeric'}), W - m, 11, {align:'right'});
   // left column
   const LX = m, LW = 82, RX = m + LW + 8, RW = W - RX - m;
@@ -1217,7 +1038,7 @@ async function buildPDF(){
   ty += 1.5; font(7.4, 'normal', soft); doc.text('If the cup tastes sour or thin: grind finer, go 1-2 °C hotter or swirl more.   Bitter or dry: grind coarser, drop 2 °C or pour gentler.', m, ty, {maxWidth:W - 2*m});
   // footer
   font(6.5, 'normal', faint);
-  doc.text(pdfText(`Made with Beanstory · ${ARTIFACT_URL} · Meters are relative scores and cell shares are estimates from published ranges, not lab values. ${notes === AI.data ? 'Bean notes written by Claude.' : ''}`), m, H - 8, {maxWidth:W - 2*m});
+  doc.text(pdfText(`Made with Beanstory · ${ARTIFACT_URL} · Meters are relative scores and cell shares are estimates from published ranges, not lab values.`), m, H - 8, {maxWidth:W - 2*m});
   return doc;
 }
 async function downloadPDF(){
@@ -1240,189 +1061,7 @@ function showMsg(t){ const el = $('#toast'); el.innerHTML = `<span class="what">
 $('#pdf-btn').addEventListener('click', downloadPDF);
 window.__buildPDF = buildPDF;
 
-/* =====================================================================
-   READ MY BAG: fill the settings from a photo of the bag and/or typed notes
-   ===================================================================== */
-const BAG = {img:null, prev:null, busy:false, ctl:null, imagesOK:false};
-function bagCollapse(c){
-  $('#bag-card').classList.toggle('collapsed', c); $('#bag-toggle').setAttribute('aria-expanded', !c); $('#bag-toggle-txt').textContent = c ? 'Show' : 'Hide';
-  try { localStorage.setItem('bs-bag-collapsed', c ? '1' : '0'); } catch (e) {}
-}
-$('#bag-toggle').addEventListener('click', () => bagCollapse(!$('#bag-card').classList.contains('collapsed')));
-try { if (localStorage.getItem('bs-bag-collapsed') === '1') bagCollapse(true); } catch (e) {}
-function bagStatus(html, cls=''){ const el = $('#bag-status'); el.className = 'bag-status ' + cls; el.innerHTML = html; }
-function setBagImage(file){
-  if (!file || !/^image\//.test(file.type)){ bagStatus('That file is not an image. Use a JPG, PNG or WebP photo of the bag.', 'warn'); return; }
-  BAG.img = file;
-  const url = URL.createObjectURL(file), t = $('#bag-thumb'); t.src = url; t.hidden = false; $('#bag-drop-txt').textContent = file.name; $('#bag-clear-img').hidden = false;
-  bagStatus('');
-}
-$('#bag-file').addEventListener('change', e => setBagImage(e.target.files[0]));
-const drop = $('#bag-drop');
-['dragenter','dragover'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add('over'); }));
-['dragleave','drop'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove('over'); }));
-drop.addEventListener('drop', e => setBagImage(e.dataTransfer.files[0]));
-$('#bag-clear-img').addEventListener('click', () => { BAG.img = null; $('#bag-thumb').hidden = true; $('#bag-file').value = ''; $('#bag-drop-txt').textContent = 'Add a photo of the bag'; $('#bag-clear-img').hidden = true; });
-document.addEventListener('paste', e => { const f = [...(e.clipboardData?.files || [])].find(f => /^image\//.test(f.type)); if (f && !$('#bag-card').classList.contains('collapsed')) setBagImage(f); });
-function bagPrompt(text){
-  const today = new Date().toISOString().slice(0, 10);
-  return `Read this coffee bag${BAG.img ? ' (photo attached)' : ''}${text ? `${BAG.img ? ' plus' : ' from'} the notes the user typed` : ''} and extract the settings for a coffee app.
-${text ? `\nUser's notes about the bag:\n"""\n${text.slice(0, 3000)}\n"""\n` : ''}
-Today is ${today}.
-
-Reply with only JSON:
-{"roaster":string|null,"coffee":string|null,"origin":string|null,"altitude_m":number|null,"process":string|null,"agtron":number|null,"roast_level":"light"|"light-medium"|"medium"|"medium-dark"|"dark"|null,"varietals":[string],"roast_date":"YYYY-MM-DD"|null,"notes":[string]}
-
-Rules:
-- origin: pick exactly one of: ${ORIGINS.map(o => o[0]).join(', ')}. Use "Other / unknown" if the country is not listed.
-- altitude_m: metres above sea level; for a range use the midpoint; convert feet to metres.
-- process: pick exactly one id: ${PROCESSES.map(p => `${p.id} (${p.name})`).join(', ')}. Map synonyms sensibly (e.g. "fully washed" -> washed, "dry process" -> natural, "pulped natural" -> semiwashed, "yeast inoculated" -> cultured, fruit/spice added during fermentation -> coferment). If the beans were aged in a whiskey, rum, wine or other barrel, or flavour-infused after processing, pick barrel even if a base process is also named, and mention the base process in notes.
-- agtron only if a number is printed; otherwise roast_level from words like "light", "omni", "filter roast" (light-medium), "espresso roast" (medium-dark).
-- varietals: names exactly from this list when they match: ${VARIETALS.flatMap(g => g.items.map(v => v.name)).join(', ')}. "Heirloom"/"Ethiopian landraces" -> Ethiopian Landrace; "Geisha" -> Gesha; "Catuai" -> Catuaí; "S795" -> S.795; "Sln 9" -> SL9.
-- roast_date: only if printed. If only a "best before" date is shown, leave null.
-- notes: up to 3 short strings for anything the user should know (e.g. tasting notes printed on the bag, or "altitude not stated").
-- Use null for anything not stated. Never guess a value that is not on the bag or in the notes.`;
-}
-async function readBag(){
-  const text = $('#bag-text').value.trim();
-  if (!AI.fn){ openSignin(); return; }
-  if (!BAG.img && !text){ bagStatus(BAG.imagesOK ? 'Add a photo of the bag or type a few notes from it.' : "Type what's on the bag first.", 'warn'); return; }
-  if (BAG.img && !BAG.imagesOK){ bagStatus("Photo reading isn't available in this view. Remove the photo and type the details instead.", 'warn'); return; }
-  if (BAG.busy) return;
-  BAG.busy = true; BAG.ctl = new AbortController(); $('#bag-go').textContent = 'Reading…'; $('#bag-go').disabled = true;
-  bagStatus('Claude is reading your bag…');
-  try {
-    const opts = {modelTier:'quick', signal:BAG.ctl.signal, cache:{gcTime:864e5}};
-    if (BAG.img) opts.images = BAG.img;
-    const j = await AI.fn.json(bagPrompt(text), opts);
-    applyBag(j || {});
-  } catch (e){
-    const msg = e.code === 'not_granted' ? 'Claude is not allowed for this page.' : e.code === 'rate_limited' ? 'Claude is busy or your usage limit was reached. Try again later.'
-      : e.code === 'image_rejected' ? 'That photo could not be read. Try a smaller, clearer JPG or PNG.' : e.code === 'images_unavailable' ? "Photo reading isn't available in this view. Type the details instead."
-      : e.code === 'invalid_json' ? 'Claude could not make sense of it. Try a clearer photo or more detailed notes.' : e.code === 'cancelled' ? '' : 'Something went wrong. Please try again.';
-    if (msg) bagStatus(msg, 'warn');
-  } finally { BAG.busy = false; $('#bag-go').textContent = 'Fill settings with Claude'; $('#bag-go').disabled = false; }
-}
-$('#bag-go').addEventListener('click', readBag);
-function applyBag(j){
-  BAG.prev = {altitude:state.altitude, origin:state.origin, process:state.process, agtron:state.agtron, days:state.days, varietals:new Set(state.varietals), bagName:state.bagName};
-  const found = [], missing = [];
-  const origin = ORIGIN[j.origin] ? j.origin : null;
-  if (origin){ state.origin = origin; found.push(['Origin', origin]); } else missing.push('origin');
-  const alt = Number(j.altitude_m);
-  if (alt > 0){ state.altitude = Math.round(clamp(alt, 600, 2400) / 50) * 50; found.push(['Altitude', state.altitude + ' m' + (alt > 2400 || alt < 600 ? ' (clamped)' : '')]); } else missing.push('altitude');
-  if (PROC[j.process]){ state.process = j.process; found.push(['Process', PROC[j.process].name]); } else missing.push('process');
-  const ag = Number(j.agtron), lvl = {light:'light', 'light-medium':'mlight', medium:'medium', 'medium-dark':'mdark', dark:'dark'}[j.roast_level];
-  if (ag >= 25 && ag <= 100){ state.agtron = Math.round(clamp(ag, 25, 95)); found.push(['Roast', 'Agtron ' + state.agtron]); }
-  else if (lvl){ const r = ROASTS.find(r => r.id === lvl); state.agtron = r.ag; found.push(['Roast', r.name + ' (Agtron ' + r.ag + ', estimated)']); } else missing.push('roast');
-  const vs = (Array.isArray(j.varietals) ? j.varietals : []).filter(n => VAR[n]);
-  if (vs.length){ state.varietals = new Set(vs); found.push(['Varietal', vs.join(', ')]); } else missing.push('varietal');
-  const rd = j.roast_date && Date.parse(j.roast_date);
-  if (rd){ const d = Math.round((Date.now() - rd) / 864e5); if (d >= 0){ state.days = clamp(d, 2, 60); found.push(['Roasted', `${j.roast_date} (${d} days ago)`]); } else missing.push('roast date'); } else missing.push('roast date');
-  state.bagName = [j.roaster, j.coffee].filter(Boolean).join(' · ') || null;
-  renderChips(); changed('bag');
-  const notes = (Array.isArray(j.notes) ? j.notes : []).slice(0, 3).map(n => `<li>${esc(String(n).slice(0, 160))}</li>`).join('');
-  bagStatus(`${state.bagName ? `<b>${esc(state.bagName)}</b>` : ''}
-    ${found.length ? `<ul class="bag-found">${found.map(([k, v]) => `<li><span>${k}</span>${esc(v)}</li>`).join('')}</ul>` : '<p>Nothing could be read from that. Try a clearer photo or more detailed notes.</p>'}
-    ${missing.length ? `<p class="bag-miss">Not found, kept as before: ${missing.join(', ')}. Set these by hand below.</p>` : ''}
-    ${notes ? `<ul class="bag-notes">${notes}</ul>` : ''}
-    <button type="button" class="btn" id="bag-undo">Undo</button>`, 'ok');
-  $('#bag-undo').addEventListener('click', () => { if (!BAG.prev) return; Object.assign(state, BAG.prev); BAG.prev = null; renderChips(); changed('bag'); bagStatus('Restored your previous settings.'); });
-}
-function bagAvailability(){
-  const ok = !!AI.fn, noPhoto = ok && !BAG.imagesOK;     // no Claude: nothing to fill with; no photos: notes only
-  $('#bag-drop').hidden = !ok || noPhoto; $('#bag-nophoto').hidden = !noPhoto; $('#bag-text').hidden = !ok;
-  $('#bag-go').textContent = ok ? 'Fill settings with Claude' : !window.claude?.use ? 'Open in Claude to use this' : !CL.checked ? 'Checking Claude…' : 'Why is this unavailable?';
-  $('#bag-text').placeholder = noPhoto ? 'What\'s on the bag, e.g. "India, S795, washed + honey, barrel aged, light roast, roasted 20 Sep"'
-    : 'Notes (optional): anything else from the bag, e.g. "washed + honey, whiskey barrel aged, 1,200 m, roasted 20 Sep"';
-}
-
-// Claude-written notes: explained once to visitors who can't get them. Never asks anyone to sign in, since the failure is not about signing in.
 const ARTIFACT_URL = 'https://claude.ai/artifact/3969w5PfFhYuEE4vGUDut4';
-const inClaude = !!window.claude?.use;
-// Why Claude is not usable here: 'outside' (not inside claude.ai), 'unavailable' (inside, but this view cannot use it),
-// 'denied' (the viewer declined or switched it off for this page). Signed-in viewers can land in either of the last two.
-const CL = {why:'outside', perm:'?', checked:false};
-function offerSignin(){
-  if (AI.fn) return;
-  $('#signin-pill').hidden = false;
-  const go = $('#signin-go'), act = $('#signin-act'), hint = $('#signin-hint'), title = $('#signin-title'), retry = $('#signin-retry');
-  CL.why = !inClaude ? 'outside' : CL.perm === 'denied' ? 'denied' : 'unavailable';
-  // Inside claude.ai the viewer is already signed in, so never ask them to sign in
-  $('#signin-lead').hidden = $('#signin-list').hidden = CL.why !== 'outside';
-  $('#signin-pill').textContent = CL.why === 'outside' ? '✦ Open in Claude' : CL.why === 'denied' ? '✦ Allow Claude notes' : '✦ Claude notes unavailable';
-  go.hidden = CL.why !== 'outside'; act.hidden = CL.why !== 'denied'; retry.hidden = CL.why === 'outside';
-  retry.classList.toggle('primary', CL.why === 'unavailable');
-  $('#signin-info').textContent = Object.entries(CL.info || {version:'v20', hasClaude:!!window.claude, framed:(() => { try { return window.top !== window.self; } catch (e) { return 'cross-origin'; } })(), host:location.host, ua:navigator.userAgent}).map(([k, v]) => k + ': ' + v).join('\n');
-  $('#signin-diag').textContent = inClaude ? `Status: Claude access is ${CL.perm === '?' ? 'not available in this view' : CL.perm}.` : '';
-  if (CL.why === 'denied'){
-    title.textContent = 'Claude is switched off for this page';
-    act.textContent = 'Open permissions';
-    hint.textContent = 'Allow Claude for this page in its Permissions menu, then press Try again. Everything else works without it.';
-  } else if (CL.why === 'unavailable'){
-    title.textContent = 'Live Claude notes are not available in this view';
-    hint.textContent = 'You are seeing the built-in summary instead. Everything else works the same: the 3D model, the notes and the V60 recipe. If Claude was just allowed for this page, press Try again.';
-  } else {
-    go.href = ARTIFACT_URL; go.textContent = 'Open in Claude';
-    hint.textContent = 'Opens Beanstory on claude.ai, where the notes are written on your own Claude account. Everything else works here without it.';
-  }
-  let seen = false; try { seen = localStorage.getItem('bs-signin-seen') === '1'; } catch (e) {}
-  // Only pop up on its own when the viewer can actually do something about it
-  if (!seen && CL.why !== 'unavailable') setTimeout(() => { if (!AI.fn) openSignin(); }, 1200);
-}
-function openSignin(){ $('#signin-modal').hidden = false; $('#signin-go').focus(); }
-function closeSignin(){ $('#signin-modal').hidden = true; try { localStorage.setItem('bs-signin-seen', '1'); } catch (e) {} $('#signin-pill').focus(); }
-$('#signin-pill').addEventListener('click', openSignin);
-$('#signin-later').addEventListener('click', closeSignin);
-$('#signin-go').addEventListener('click', () => { try { localStorage.setItem('bs-signin-seen', '1'); } catch (err) {} setTimeout(() => $('#signin-modal').hidden = true, 300); });
-$('#signin-act').addEventListener('click', async () => {
-  try { localStorage.setItem('bs-signin-seen', '1'); } catch (err) {}
-  try { const pm = await window.claude.use('permissions'); await pm.manage(); } catch (err) { $('#signin-diag').textContent = 'Could not open the panel. Use this page\'s Permissions menu in claude.ai instead.'; return; }
-  await initClaude(); if (AI.fn) $('#signin-modal').hidden = true; else offerSignin();
-});
-$('#signin-copy').addEventListener('click', async () => {
-  const t = $('#signin-info').textContent, b = $('#signin-copy');
-  try { await navigator.clipboard.writeText(t); b.textContent = 'Copied'; } catch (e) { const r = document.createRange(); r.selectNodeContents($('#signin-info')); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); b.textContent = 'Selected: press copy'; }
-  setTimeout(() => b.textContent = 'Copy details', 2500);
-});
-$('#signin-retry').addEventListener('click', async () => {
-  const b = $('#signin-retry'), label = b.textContent; b.disabled = true; b.textContent = 'Checking…'; $('#signin-diag').textContent = '';
-  await initClaude();
-  b.disabled = false; b.textContent = label;
-  if (AI.fn){ $('#signin-modal').hidden = true; return; }
-  offerSignin();
-  $('#signin-diag').textContent = 'Checked just now: Claude is still not available in this view, so the built-in summary stays on.';
-});
-$('#signin-modal').addEventListener('click', e => { if (e.target.id === 'signin-modal') closeSignin(); });
-addEventListener('keydown', e => { if (e.key === 'Escape' && !$('#signin-modal').hidden) closeSignin(); });
-if (!inClaude) offerSignin();
-bagAvailability();
-async function gatherInfo(fn, perm){
-  const t0 = performance.now(), out = {version:'v20', time:new Date().toISOString(), framed:(() => { try { return window.top !== window.self; } catch (e) { return 'cross-origin'; } })(), host:location.host, ref:document.referrer || '(none)',
-    hasClaude:!!window.claude, claudeKeys:Object.keys(window.claude || {}).join(','), sample:fn ? 'function' : 'null', permissionsState:perm, ua:navigator.userAgent};
-  for (const n of ['permissions','downloads','user','artifact']){ try { const v = await Promise.race([window.claude.use(n), new Promise(r => setTimeout(() => r('timeout'), 3000))]); out['use_' + n] = v === 'timeout' ? 'timeout' : v ? 'ok' : 'null'; } catch (e) { out['use_' + n] = 'error ' + (e.code || e.message); } }
-  try { const pm = await window.claude.use('permissions'); if (pm) out.permissionMap = JSON.stringify(await pm.state()); } catch (e) {}
-  if (fn){ try { out.limits = JSON.stringify(await fn.limits()); } catch (e) { out.limits = 'error ' + (e.code || e.message); } }
-  out.ms = Math.round(performance.now() - t0);
-  return out;
-}
-async function initClaude(){
-  if (!window.claude?.use || AI.fn) return;
-  let fn = null, perm = '?';
-  try { fn = await window.claude.use('sample'); } catch (e) {}
-  try { const pm = await window.claude.use('permissions'); if (pm) perm = await pm.state('sample'); } catch (e) {}
-  CL.perm = perm; CL.checked = true;
-  CL.info = await gatherInfo(fn, perm);
-  if (!fn || perm === 'denied'){ offerSignin(); bagAvailability(); return; }
-  $('#signin-pill').hidden = true; $('#signin-modal').hidden = true;
-  fn.limits().then(l => { BAG.imagesOK = !!l?.images; bagAvailability(); }).catch(() => bagAvailability());
-  AI.fn = fn; $('#ask-sec').hidden = false; renderNotes();
-  runAI(false);            // one write-up at load; cached for a day for the same bag
-}
-initClaude();
-// A null answer is not memoised: if the viewer signs in or allows Claude in another tab, coming back re-checks (at most 4 times).
-let clRecheck = 0;
-document.addEventListener('visibilitychange', () => { if (!document.hidden && !AI.fn && inClaude && clRecheck++ < 4) initClaude(); });
 
 const labelOf = c => typeof c.label === 'function' ? c.label(M) : c.label;
 function selectCallout(id){ state.selected = state.selected === id ? null : id; renderReading(); liveCallouts.forEach(o => o.el.classList.toggle('active', o.c.id === state.selected)); }
@@ -1448,7 +1087,7 @@ function renderRecipe(){
     <div class="field"><div class="field-head"><label class="label" for="grinder">Grinder</label><span class="readout">${r.grindFull}</span></div>
       <select id="grinder">${GRINDERS.map(g => `<option value="${g.id}"${g.id === state.grinder ? ' selected' : ''}>${g.name}</option>`).join('')}</select></div>
     <div class="rstats">
-      <div class="stat"><span class="k">Dose</span><span class="v dose"><button type="button" id="dose-dn" aria-label="Less coffee">−</button>${r.dose} g<button type="button" id="dose-up" aria-label="More coffee">+</button></span></div>
+      <div class="stat"><span class="k">Dose</span><span class="v">${r.dose} g</span><span class="s">coffee</span></div>
       <div class="stat"><span class="k">Water</span><span class="v">${r.water} g</span><span class="s">1:${r.ratio}</span></div>
       <div class="stat"><span class="k">Bloom</span><span class="v">${r.pours[0].to} g</span><span class="s">${r.bloomS} s</span></div>
       <div class="stat"><span class="k">Temp</span><span class="v">${r.tLo}–${r.tHi}°</span><span class="s">°C</span></div>
@@ -1465,8 +1104,6 @@ function renderRecipe(){
       <div class="hint">Grinder settings are typical starting points. Two units of the same model can differ by a few steps, so adjust by taste.</div>
       <div class="fix"><div><b>Sour, thin</b>Grind finer, go 1–2 °C hotter or swirl more.</div><div><b>Bitter, dry</b>Grind coarser, drop 2 °C or pour gentler.</div></div></div>`;
   $('#grinder').addEventListener('change', e => { state.grinder = e.target.value; try { localStorage.setItem('bs-grinder', state.grinder); } catch (er) {} changed('grinder'); });
-  $('#dose-dn').addEventListener('click', () => { state.dose = Math.max(10, state.dose - 1); changed('dose'); });
-  $('#dose-up').addEventListener('click', () => { state.dose = Math.min(30, state.dose + 1); changed('dose'); });
 }
 
 /* =====================================================================
@@ -1476,7 +1113,7 @@ let toastTimer = 0;
 function showToast(kind, prev){
   const keys = [['CO₂','co2'],['Density','density'],['Porosity','porosity'],['Solubility','solubility'],['Fines risk','fines'],['Acidity','acidity'],['Sweetness','sweetness'],['Body','body']];
   const ds = keys.map(([n,k]) => ({n, a:prev[k], b:M[k]})).filter(d => Math.abs(d.b - d.a) > .02).sort((x,y) => Math.abs(y.b - y.a) - Math.abs(x.b - x.a)).slice(0, 3);
-  const what = kind === 'altitude' ? `Altitude ${state.altitude} m` : kind === 'process' ? M.P.name : kind === 'roast' ? `Agtron ${state.agtron}` : kind === 'varietal' ? 'Varietal mix' : kind === 'days' ? `Roasted ${state.days} days ago` : kind === 'bag' ? (state.bagName ? `Read: ${state.bagName}` : 'Settings from your bag') : kind === 'origin' ? `Origin: ${state.origin}` : kind === 'grinder' ? grinderOf(state.grinder).name : `Dose ${state.dose} g`;
+  const what = kind === 'altitude' ? `Altitude ${state.altitude} m` : kind === 'process' ? M.P.name : kind === 'roast' ? `Agtron ${state.agtron}` : kind === 'varietal' ? 'Varietal mix' : kind === 'days' ? `Roasted ${state.days} days ago` : kind === 'origin' ? `Origin: ${state.origin}` : kind === 'grinder' ? grinderOf(state.grinder).name : `Dose ${state.dose} g`;
   const r = M.recipe, pr = prev.recipe;
   const rec = [];
   if (r.tLo !== pr.tLo) rec.push(`<span class="delta">Temp <b class="${r.tLo > pr.tLo ? 'up' : 'dn'}">${r.tLo}–${r.tHi}°</b></span>`);
@@ -2519,7 +2156,7 @@ function layout(){
 }
 new ResizeObserver(layout).observe(stage);
 window.__layout = layout;
-try { if (localStorage.getItem('bs-notes') === '0') $('.notes').hidden = true; if (localStorage.getItem('bs-recipe') === '0') $('.recipe').hidden = true; } catch (e) {}
+try { if (localStorage.getItem('bs-notes') === '0') $('.notes').hidden = true; } catch (e) {}
 syncPanels();
 addEventListener('resize', syncPanels);
 addEventListener('resize', layout);
@@ -2567,7 +2204,7 @@ layout();
 if (!reduceMotion) trans = {t0:performance.now(), phase:2, p0:camera.position.clone(), q0:controls.target.clone()};
 $('#loading').remove();
 window.__bsReady = true;
-window.__bs = {goTo, state, changed, applyBag, get M(){ return M; }};
+window.__bs = {goTo, state, changed, get M(){ return M; }};
 requestAnimationFrame(animate);
 </script>
 
